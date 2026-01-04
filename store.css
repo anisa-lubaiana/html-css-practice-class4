@@ -1,0 +1,75 @@
+/* Fonts and colors */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f9fafb;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #0ea5e9;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  font-family: 'Playfair Display', serif;
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  padding: 30px;
+  text-align: center;
+}
+#about { background: #e0f2fe; }
+#projects { background: #fef9c3; }
+#contact { background: #d1fae5; }
+
+/* Cards */
+.card {
+  background: white;
+  margin: 15px auto;
+  padding: 15px;
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0ea5e9;
+  text-decoration: none;
+}
+.card a:hover {
+  color: #0369a1;
+}
+
+/* Button */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #0ea5e9;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #0369a1;
+}
+
+/* Footer */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

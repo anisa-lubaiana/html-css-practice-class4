@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Service Card</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#66ccff, #3399ff);
+      min-height: 100vh;              /* full screen height */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      width: 300px;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* upgrade: shadow */
+    }
+    .card i {
+      font-size: 40px;
+      color: #3399ff;
+      margin-bottom: 10px;
+    }
+    .card button {
+      margin-top: 15px;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      background: #3399ff;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .card button:hover { background: #0066cc; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <i class="fa fa-cog"></i>
+    <h3>My Service</h3>
+    <p>I provide web design help.</p>
+    <button>Learn More</button>
+  </div>
+</body>
+</html>

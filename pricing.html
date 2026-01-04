@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pricing Card</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eef;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      width: 280px;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    .popular { border: 2px solid blue; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: blue;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .btn:hover { background: darkblue; }
+  </style>
+</head>
+<body>
+  <div class="card popular">
+    <h3>Pro Plan</h3>
+    <p>$19/month</p>
+    <ul style="list-style:none; padding:0;">
+      <li>✔ Feature 1</li>
+      <li>✔ Feature 2</li>
+      <li>✔ Feature 3</li>
+    </ul>
+    <a class="btn" href="#">Subscribe</a>
+  </div>
+</body>
+</html>
